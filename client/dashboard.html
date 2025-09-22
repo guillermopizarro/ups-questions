@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Panel Docente</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header><h1>Panel Docente</h1></header>
+
+
+<section class="card">
+<h2>Autenticación</h2>
+<form id="loginForm">
+<input id="email" type="email" placeholder="docente@ups.edu.ec" required />
+<input id="password" type="password" placeholder="Contraseña" required />
+<button>Ingresar</button>
+</form>
+</section>
+
+
+<section class="card">
+<h2>Mis Kahoots</h2>
+<button id="newQuizBtn">Nuevo Kahoot</button>
+<ul id="quizList"></ul>
+</section>
+
+
+<section class="card">
+<h2>Crear Pregunta</h2>
+<form id="qForm">
+<input id="qPrompt" placeholder="Enunciado" required />
+<div class="grid4">
+<input data-color="red" placeholder="Opción roja" required />
+<input data-color="blue" placeholder="Opción azul" required />
+<input data-color="yellow" placeholder="Opción amarilla" required />
+<input data-color="green" placeholder="Opción verde" required />
+</div>
+<label>Correcta:
+<select id="correct">
+<option value="red">Roja</option>
+<option value="blue">Azul</option>
+<option value="yellow">Amarilla</option>
+<option value="green">Verde</option>
+</select>
+</label>
+<label>Tiempo (s) <input id="qTime" type="number" min="5" value="30"/></label>
+<label>Puntos base <input id="qPoints" type="number" min="100" value="1000"/></label>
+<button>Agregar</button>
+</form>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kahoot-like | Inicio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Kahoot-like</h1>
+        <nav>
+        <a href="dashboard.html">Docente</a>
+        <a href="play.html">Unirme con PIN</a>
+        <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <section class="card">
+    <h2>Ingresar como estudiante</h2>
+    <form id="joinForm">
+    <label>PIN de sesión <input id="pin" required maxlength="6" pattern="\\d{6}" /></label>
+    <label>Correo académico <input id="email" type="email" required placeholder="nombre@est.ups.edu.ec" /></label>
+    <label>Apodo <input id="nick" required /></label>
+    <button>Unirme</button>
+    </form>
+    </section>
+
+    <script type="module" src="js/student.js"></script>
+    </body>
+</html>
